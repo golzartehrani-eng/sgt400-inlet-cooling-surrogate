@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated article and this repository."
+title: "Code for: Machine Learning for Thermal-Limit Assessment and Constraint-Aware Inlet-Air Cooling Analysis of a Siemens SGT-400 Gas Turbine"
+type: software
+authors:
+  - family-names: "Golzar Tehrani"
+    given-names: "Reza"
+  - family-names: "Nejatolahi"
+    given-names: "Mostafa"
+license: MIT
+repository-code: "https://github.com/golzartehrani-eng/sgt400-inlet-cooling-surrogate"
+# doi: "10.5281/zenodo.XXXXXXX"   # add after the Zenodo release
+date-released: "2026-12-21"
+version: "1.0.0"
+keywords:
+  - gas turbine
+  - inlet-air cooling
+  - multilayer perceptron
+  - thermal limit
+  - surrogate model
